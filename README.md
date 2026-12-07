@@ -91,8 +91,3 @@ The `Seam Carving` window shows each seam in red before removing it, with a 100 
 
 For a current image of height `H` and width `W`, finding and removing one seam takes **O(H × W) time** and **O(H × W) extra space**. Removing `K` seams takes at most **O(K × H × W) time**, using the original dimensions for this upper bound. The image gets smaller after each removal. Displaying each seam also adds a 100 ms pause.
 
-## Common problems
-
-- **`opencv2/opencv.hpp` not found or `opencv4` missing from pkg-config:** Install `libopencv-dev` and use the complete compile command above. You can check detection with `pkg-config --modversion opencv4`.
-- **Picture could not be opened or found:** Check the image path. Relative paths are resolved from the terminal's current folder. Avoid spaces in the path.
-- **The image window does not open:** Run from a graphical desktop with an OpenCV installation that supports GUI windows. A terminal-only server will need a display setup.
